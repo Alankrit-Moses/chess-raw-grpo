@@ -1,0 +1,7 @@
+# Versions from supplied upstream uv.lock; use the matching existing cluster vLLM environment.
+accelerate==1.15.0
+datasets==5.1.0
+transformers==5.22.1
+trl==1.17.1
+python-chess==1.999
+# torch==2.15.0 in upstream lock; install matching CUDA/vLLM build separately.

@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+chess-datasets/
+checkpoints/
+out/
+*.safetensors
+*.pt
+wandb/
